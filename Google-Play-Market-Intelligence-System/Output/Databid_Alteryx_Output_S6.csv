@@ -1,0 +1,97 @@
+Category,UpdateFrequency,Avg_Rating,Count
+Video Players & Editors,Frequent,3.8243517138599,10065
+House & Home,Frequent,3.79885931558936,5523
+News & Magazines,Frequent,4.1495587346363,24815
+Entertainment,Frequent,4.01327691677726,80591
+Photography,Frequent,3.90851967294574,22137
+Educational,Frequent,4.13751601605878,11707
+Simulation,Frequent,3.81751189890039,18279
+Comics,Frequent,3.93042596348885,1972
+Casino,Frequent,4.12761550716941,3766
+Sports,Frequent,4.07439225219571,25504
+Shopping,Frequent,4.1891947843282,32364
+Card,Frequent,4.03932139166379,5806
+Racing,Frequent,4.01010041346722,6772
+Maps & Navigation,Frequent,3.90344636678201,14450
+Action,Frequent,4.00785389744498,16947
+Travel & Local,Frequent,4.03737230606997,30346
+Beauty,Frequent,4.0595203488372,4128
+Music & Audio,Frequent,4.29724086598305,77923
+Education,Frequent,4.20466240942559,123241
+Puzzle,Frequent,4.24377761163596,29426
+Food & Drink,Frequent,4.15439618180222,22838
+Arcade,Frequent,4.27432186087202,27428
+Health & Fitness,Frequent,4.02120700437769,31980
+Business,Frequent,4.0533071169399,49333
+Word,Frequent,4.22704785803908,5579
+Productivity,Frequent,4.02166971187624,35575
+Finance,Frequent,3.98728733706744,38206
+Auto & Vehicles,Frequent,3.8896562698918,9426
+Communication,Frequent,4.09979870837877,23846
+Strategy,Frequent,3.97374152088539,5602
+Weather,Frequent,4.11587054006629,5129
+Trivia,Frequent,4.10321459600348,6906
+Dating,Frequent,3.82912527259511,4127
+Personalization,Frequent,4.25332664154088,52801
+Tools,Frequent,3.91796213442528,79122
+Lifestyle,Frequent,4.12066319279949,52775
+Books & Reference,Frequent,4.2842271393449,63045
+Music,Frequent,3.89792651873409,2749
+Social,Frequent,4.18784609120519,24560
+Libraries & Demo,Frequent,4.07853783668234,2339
+Medical,Frequent,4.05834429343857,13686
+Board,Frequent,4.07302873986735,6785
+Casual,Frequent,4.13271484374999,26624
+Parenting,Frequent,4.02179884802835,2257
+Art & Design,Frequent,3.97902509438151,9006
+Events,Frequent,4.28517828632249,3758
+Adventure,Frequent,4.08427516778529,14900
+Role Playing,Frequent,3.96912315763178,8006
+Simulation,Infrequent,3.74136310223267,851
+Productivity,Infrequent,3.92314390467461,2182
+Education,Infrequent,4.10083715367749,5017
+Shopping,Infrequent,3.87155555555556,450
+Communication,Infrequent,3.89962917181706,809
+Casual,Infrequent,4.01991471215352,2345
+Maps & Navigation,Infrequent,3.77989778534924,587
+Photography,Infrequent,3.73093220338983,708
+Tools,Infrequent,3.89348852901485,5928
+Lifestyle,Infrequent,4.02481632653061,2450
+Finance,Infrequent,3.95387453874539,813
+Puzzle,Infrequent,4.08265021886191,2513
+Books & Reference,Infrequent,4.33342513770656,3994
+Adventure,Infrequent,3.94897959183674,833
+Educational,Infrequent,4.1171875,704
+House & Home,Infrequent,3.74736842105263,19
+Health & Fitness,Infrequent,3.93901569186876,1402
+Social,Infrequent,4.10278184480234,683
+Travel & Local,Infrequent,3.97875536480687,1398
+Strategy,Infrequent,3.99065934065934,364
+Libraries & Demo,Infrequent,4.06980392156863,255
+Racing,Infrequent,3.87796610169492,767
+Trivia,Infrequent,3.9989932885906,298
+Dating,Infrequent,3.85,2
+Business,Infrequent,3.94948542024014,1166
+Casino,Infrequent,4.08691983122363,237
+Card,Infrequent,3.85084269662921,356
+Events,Infrequent,3.8,1
+Music & Audio,Infrequent,4.1554424778761,2260
+Word,Infrequent,4.13392857142857,280
+Board,Infrequent,3.97703081232493,357
+Comics,Infrequent,3.89529411764706,85
+Auto & Vehicles,Infrequent,4.021875,32
+Food & Drink,Infrequent,3.91764705882353,51
+Entertainment,Infrequent,3.89406836461127,2984
+Beauty,Infrequent,3.98,5
+Medical,Infrequent,4.03297730307076,749
+Action,Infrequent,4.00703259005146,1166
+Music,Infrequent,3.77469879518072,83
+Arcade,Infrequent,4.1293384135781,2887
+News & Magazines,Infrequent,4.04833574529667,691
+Parenting,Infrequent,4,11
+Art & Design,Infrequent,4.03333333333333,18
+Sports,Infrequent,3.90822342901474,1289
+Role Playing,Infrequent,3.89399141630901,233
+Video Players & Editors,Infrequent,3.68162878787879,528
+Weather,Infrequent,3.81677852348993,298
+Personalization,Infrequent,4.18808383233534,5010

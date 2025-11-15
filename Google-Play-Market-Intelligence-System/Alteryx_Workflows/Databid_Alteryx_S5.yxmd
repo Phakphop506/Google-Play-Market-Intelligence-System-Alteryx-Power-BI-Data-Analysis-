@@ -1,0 +1,700 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2025.1">
+  <Nodes>
+    <Node ToolID="1">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="78" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File RecordLimit="" SearchSubDirs="False" FileFormat="0" OutputFileName="">C:\Users\LENOVO\Downloads\Google-Playstore.csv</File>
+          <FormatSpecificOptions>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreErrors>False</IgnoreErrors>
+            <AllowShareWrite>False</AllowShareWrite>
+            <ImportLine>1</ImportLine>
+            <FieldLen>254</FieldLen>
+            <SingleThreadRead>False</SingleThreadRead>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <Delimeter>,</Delimeter>
+            <QuoteRecordBreak>False</QuoteRecordBreak>
+            <CodePage>28591</CodePage>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Google-Playstore.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="App Name" size="254" source="File: C:\Users\LENOVO\Downloads\Google-Playstore.csv" type="V_String" />
+            <Field name="App Id" size="254" source="File: C:\Users\LENOVO\Downloads\Google-Playstore.csv" type="V_String" />
+            <Field name="Category" size="254" source="File: C:\Users\LENOVO\Downloads\Google-Playstore.csv" type="V_String" />
+            <Field name="Rating" size="254" source="File: C:\Users\LENOVO\Downloads\Google-Playstore.csv" type="V_String" />
+            <Field name="Rating Count" size="254" source="File: C:\Users\LENOVO\Downloads\Google-Playstore.csv" type="V_String" />
+            <Field name="Installs" size="254" source="File: C:\Users\LENOVO\Downloads\Google-Playstore.csv" type="V_String" />
+            <Field name="Minimum Installs" size="254" source="File: C:\Users\LENOVO\Downloads\Google-Playstore.csv" type="V_String" />
+            <Field name="Maximum Installs" size="254" source="File: C:\Users\LENOVO\Downloads\Google-Playstore.csv" type="V_String" />
+            <Field name="Free" size="254" source="File: C:\Users\LENOVO\Downloads\Google-Playstore.csv" type="V_String" />
+            <Field name="Price" size="254" source="File: C:\Users\LENOVO\Downloads\Google-Playstore.csv" type="V_String" />
+            <Field name="Currency" size="254" source="File: C:\Users\LENOVO\Downloads\Google-Playstore.csv" type="V_String" />
+            <Field name="Size" size="254" source="File: C:\Users\LENOVO\Downloads\Google-Playstore.csv" type="V_String" />
+            <Field name="Minimum Android" size="254" source="File: C:\Users\LENOVO\Downloads\Google-Playstore.csv" type="V_String" />
+            <Field name="Developer Id" size="254" source="File: C:\Users\LENOVO\Downloads\Google-Playstore.csv" type="V_String" />
+            <Field name="Developer Website" size="254" source="File: C:\Users\LENOVO\Downloads\Google-Playstore.csv" type="V_String" />
+            <Field name="Developer Email" size="254" source="File: C:\Users\LENOVO\Downloads\Google-Playstore.csv" type="V_String" />
+            <Field name="Released" size="254" source="File: C:\Users\LENOVO\Downloads\Google-Playstore.csv" type="V_String" />
+            <Field name="Last Updated" size="254" source="File: C:\Users\LENOVO\Downloads\Google-Playstore.csv" type="V_String" />
+            <Field name="Content Rating" size="254" source="File: C:\Users\LENOVO\Downloads\Google-Playstore.csv" type="V_String" />
+            <Field name="Privacy Policy" size="254" source="File: C:\Users\LENOVO\Downloads\Google-Playstore.csv" type="V_String" />
+            <Field name="Ad Supported" size="254" source="File: C:\Users\LENOVO\Downloads\Google-Playstore.csv" type="V_String" />
+            <Field name="In App Purchases" size="254" source="File: C:\Users\LENOVO\Downloads\Google-Playstore.csv" type="V_String" />
+            <Field name="Editors Choice" size="254" source="File: C:\Users\LENOVO\Downloads\Google-Playstore.csv" type="V_String" />
+            <Field name="Scraped Time" size="254" source="File: C:\Users\LENOVO\Downloads\Google-Playstore.csv" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="3">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="282" y="78" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="True" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="App Name" selected="True" rename="app_name" />
+            <SelectField field="App Id" selected="True" rename="app_id" />
+            <SelectField field="Category" selected="True" rename="category" />
+            <SelectField field="Rating" selected="True" rename="rating" type="Double" size="8" />
+            <SelectField field="Rating Count" selected="True" rename="rating_count" />
+            <SelectField field="Installs" selected="True" rename="installs_raw" />
+            <SelectField field="Minimum Installs" selected="True" rename="min_installs" type="Double" size="8" />
+            <SelectField field="Maximum Installs" selected="False" />
+            <SelectField field="Free" selected="True" rename="is_free" />
+            <SelectField field="Price" selected="True" rename="price" />
+            <SelectField field="Currency" selected="False" />
+            <SelectField field="Size" selected="False" />
+            <SelectField field="Minimum Android" selected="False" />
+            <SelectField field="Developer Id" selected="False" />
+            <SelectField field="Developer Website" selected="False" />
+            <SelectField field="Developer Email" selected="False" />
+            <SelectField field="Released" selected="True" rename="released_raw" />
+            <SelectField field="Last Updated" selected="True" rename="last_updated_raw" />
+            <SelectField field="Content Rating" selected="False" />
+            <SelectField field="Privacy Policy" selected="False" />
+            <SelectField field="Ad Supported" selected="True" rename="ad_supported" />
+            <SelectField field="In App Purchases" selected="True" rename="iap" />
+            <SelectField field="Editors Choice" selected="False" />
+            <SelectField field="Scraped Time" selected="True" rename="scraped_time_raw" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="5">
+      <GuiSettings>
+        <Position x="174" y="78" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Value name="Check Box (135)">False</Value>
+          <Value name="Check Box (136)">False</Value>
+          <Value name="List Box (11)">"App Name","App Id","Category","Rating","Rating Count","Installs","Minimum Installs","Maximum Installs","Free","Price","Currency","Size","Minimum Android","Developer Id","Developer Website","Developer Email","Released","Last Updated","Content Rating","Privacy Policy","Ad Supported","In App Purchases","Editors Choice","Scraped Time"</Value>
+          <Value name="Check Box (84)">True</Value>
+          <Value name="Check Box (117)">True</Value>
+          <Value name="Check Box (15)">True</Value>
+          <Value name="Check Box (109)">False</Value>
+          <Value name="Check Box (122)">False</Value>
+          <Value name="Check Box (53)">False</Value>
+          <Value name="Check Box (58)">False</Value>
+          <Value name="Check Box (70)">False</Value>
+          <Value name="Check Box (77)">False</Value>
+          <Value name="Drop Down (81)">upper</Value>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+      </Properties>
+      <EngineSettings Macro="Cleanse.yxmc" />
+    </Node>
+    <Node ToolID="7">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.RegEx.RegEx">
+        <Position x="390" y="78" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Field>installs_raw</Field>
+          <RegExExpression value="[+,]" />
+          <CaseInsensitve value="False" />
+          <Method>Replace</Method>
+          <Replace expression="">
+            <CopyUnmatched value="True" />
+          </Replace>
+          <ParseSimple>
+            <SplitToRows value="False" />
+            <RootName>installs_split</RootName>
+            <NumFields value="2" />
+            <ErrorHandling>Warn</ErrorHandling>
+          </ParseSimple>
+          <ParseComplex>
+            <Field field="No Marked Groups Found" type="No Marked Groups Found" size="No Marked Groups Found" />
+          </ParseComplex>
+          <Match>
+            <Field>app_name_Matched</Field>
+            <ErrorUnmatched value="False" />
+          </Match>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxRegEx" />
+    </Node>
+    <Node ToolID="10">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DateTime.DateTime">
+        <Position x="606" y="78" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <IsFrom value="False" />
+          <InputFieldName>released_raw</InputFieldName>
+          <Language>English</Language>
+          <Format>%b %d, %Y</Format>
+          <OutputFieldName>released_dt</OutputFieldName>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Convert released_raw From:
+Custom</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDateTime" />
+    </Node>
+    <Node ToolID="11">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DateTime.DateTime">
+        <Position x="714" y="78" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <IsFrom value="False" />
+          <InputFieldName>last_updated_raw</InputFieldName>
+          <Language>English</Language>
+          <Format>%b %d, %Y</Format>
+          <OutputFieldName>last_updated_dt</OutputFieldName>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Convert last_updated_raw From:
+Custom</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDateTime" />
+    </Node>
+    <Node ToolID="12">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DateTime.DateTime">
+        <Position x="822" y="78" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <IsFrom value="False" />
+          <InputFieldName>scraped_time_raw</InputFieldName>
+          <Language>English</Language>
+          <Format>%Y-%m-%d %H:%M:%S</Format>
+          <OutputFieldName>scraped_dt</OutputFieldName>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Convert scraped_time_raw From:
+Custom</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDateTime" />
+    </Node>
+    <Node ToolID="14">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="942" y="78" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="IIF(IsNull([released_dt]), [last_updated_dt], [released_dt])" field="release_or_update_dt" size="19" type="DateTime" enabled="true" />
+            <FormulaField expression="Max(1, DateTimeDiff([scraped_dt], [release_or_update_dt], &quot;days&quot;))" field="age_days" size="8" type="Double" enabled="true" />
+            <FormulaField expression="IIF(&#xA;    IsNull([min_installs_filled]) OR [age_days] = 0,&#xA;    0,&#xA;    [min_installs_filled] / [age_days]&#xA;)" field="installs_per_day" size="8" type="Double" enabled="true" />
+            <FormulaField expression="IIF(&#xA;    IsNull(ToNumber([rating_count])) OR [age_days] = 0,&#xA;    0,&#xA;    ToNumber([rating_count]) / [age_days]&#xA;)" field="ratings_per_day" size="8" type="Double" enabled="true" />
+            <FormulaField expression="Log10(1 + [installs_per_day])" field="log_installs_per_day" size="8" type="Double" enabled="true" />
+            <FormulaField expression="Log10(1 + [ratings_per_day])" field="log_ratings_per_day" size="8" type="Double" enabled="true" />
+            <FormulaField expression="IIF(IsNull([release_or_update_dt]), Null(), DateTimeYear([release_or_update_dt]))" field="released_year" size="8" type="Double" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>release_or_update_dt = IIF(IsNull([released_dt]), [last_updated_dt], [released_d...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="15">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="1062" y="78" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression><![CDATA[[age_days] >= 7 AND [min_installs_filled] > 10
+]]></Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[[age_days] >= 7 AND [min_installs_filled] > 10
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="16">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AutoField.AutoField">
+        <Position x="1182" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Fields>
+            <Field field="app_name" selected="True" />
+            <Field field="app_id" selected="True" />
+            <Field field="category" selected="True" />
+            <Field field="rating_count" selected="True" />
+            <Field field="installs_raw" selected="True" />
+            <Field field="is_free" selected="True" />
+            <Field field="price" selected="True" />
+            <Field field="released_raw" selected="True" />
+            <Field field="last_updated_raw" selected="True" />
+            <Field field="ad_supported" selected="True" />
+            <Field field="iap" selected="True" />
+            <Field field="scraped_time_raw" selected="True" />
+            <Field field="*Unknown" selected="True" />
+          </Fields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="app_name" size="150" source="Formula: Trim([_CurrentField_],&quot; 	&quot;+CharFromInt(10)+CharFromInt(13)+CharFromInt(160)) (BatchMacro) (BatchMacro)" type="V_String" />
+            <Field name="app_id" size="150" source="Formula: Trim([_CurrentField_],&quot; 	&quot;+CharFromInt(10)+CharFromInt(13)+CharFromInt(160)) (BatchMacro) (BatchMacro)" type="V_String" />
+            <Field name="category" size="23" source="Formula: Trim([_CurrentField_],&quot; 	&quot;+CharFromInt(10)+CharFromInt(13)+CharFromInt(160)) (BatchMacro) (BatchMacro)" type="V_String" />
+            <Field name="rating" source="Formula: Trim([_CurrentField_],&quot; 	&quot;+CharFromInt(10)+CharFromInt(13)+CharFromInt(160)) (BatchMacro) (BatchMacro)" type="Double" />
+            <Field name="rating_count" size="9" source="Formula: Trim([_CurrentField_],&quot; 	&quot;+CharFromInt(10)+CharFromInt(13)+CharFromInt(160)) (BatchMacro) (BatchMacro)" type="V_String" />
+            <Field name="installs_raw" source="Formula: Trim([_CurrentField_],&quot; 	&quot;+CharFromInt(10)+CharFromInt(13)+CharFromInt(160)) (BatchMacro) (BatchMacro)" type="Int64" />
+            <Field name="min_installs" source="Formula: Trim([_CurrentField_],&quot; 	&quot;+CharFromInt(10)+CharFromInt(13)+CharFromInt(160)) (BatchMacro) (BatchMacro)" type="Double" />
+            <Field name="is_free" source="Formula: Trim([_CurrentField_],&quot; 	&quot;+CharFromInt(10)+CharFromInt(13)+CharFromInt(160)) (BatchMacro) (BatchMacro)" type="Bool" />
+            <Field name="price" source="Formula: Trim([_CurrentField_],&quot; 	&quot;+CharFromInt(10)+CharFromInt(13)+CharFromInt(160)) (BatchMacro) (BatchMacro)" type="Double" />
+            <Field name="released_raw" size="12" source="Formula: Trim([_CurrentField_],&quot; 	&quot;+CharFromInt(10)+CharFromInt(13)+CharFromInt(160)) (BatchMacro) (BatchMacro)" type="String" />
+            <Field name="last_updated_raw" size="12" source="Formula: Trim([_CurrentField_],&quot; 	&quot;+CharFromInt(10)+CharFromInt(13)+CharFromInt(160)) (BatchMacro) (BatchMacro)" type="String" />
+            <Field name="ad_supported" source="Formula: Trim([_CurrentField_],&quot; 	&quot;+CharFromInt(10)+CharFromInt(13)+CharFromInt(160)) (BatchMacro) (BatchMacro)" type="Bool" />
+            <Field name="iap" source="Formula: Trim([_CurrentField_],&quot; 	&quot;+CharFromInt(10)+CharFromInt(13)+CharFromInt(160)) (BatchMacro) (BatchMacro)" type="Bool" />
+            <Field name="scraped_time_raw" source="Formula: Trim([_CurrentField_],&quot; 	&quot;+CharFromInt(10)+CharFromInt(13)+CharFromInt(160)) (BatchMacro) (BatchMacro)" type="DateTime" />
+            <Field name="installs_clean" source="Formula: ToNumber([installs_raw])" type="Double" />
+            <Field name="min_installs_filled" source="Formula: IIF(IsNull([min_installs]), [installs_clean], [min_installs])" type="Double" />
+            <Field name="released_dt" source="DateTime: To %b %d, %Y" type="Date" />
+            <Field name="last_updated_dt" source="DateTime: To %b %d, %Y" type="Date" />
+            <Field name="scraped_dt" source="DateTime: To %Y-%m-%d %H:%M:%S" type="DateTime" />
+            <Field name="release_or_update_dt" source="Formula: IIF(IsNull([released_dt]), [last_updated_dt], [released_dt])" type="DateTime" />
+            <Field name="age_days" source="Formula: Max(1, DateTimeDiff([scraped_dt], [release_or_update_dt], &quot;days&quot;))" type="Double" />
+            <Field name="installs_per_day" source="Formula: IIF(&#xA;    IsNull([min_installs_filled]) OR [age_days] = 0,&#xA;    0,&#xA;    [min_installs_filled] / [age_days]&#xA;)" type="Double" />
+            <Field name="ratings_per_day" source="Formula: IIF(&#xA;    IsNull(ToNumber([rating_count])) OR [age_days] = 0,&#xA;    0,&#xA;    ToNumber([rating_count]) / [age_days]&#xA;)" type="Double" />
+            <Field name="log_installs_per_day" source="Formula: Log10(1 + [installs_per_day])" type="Double" />
+            <Field name="log_ratings_per_day" source="Formula: Log10(1 + [ratings_per_day])" type="Double" />
+            <Field name="released_year" source="Formula: IIF(IsNull([release_or_update_dt]), Null(), DateTimeYear([release_or_update_dt]))" type="Double" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxAutoField" />
+    </Node>
+    <Node ToolID="19">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="486" y="78" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="ToNumber([installs_raw])" field="installs_clean" size="8" type="Double" enabled="true" />
+            <FormulaField expression="IIF(IsNull([min_installs]), [installs_clean], [min_installs])" field="min_installs_filled" size="8" type="Double" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>installs_clean = ToNumber([installs_raw])
+min_installs_filled = IIF(IsNull([min_...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="20">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="1374" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="category" action="GroupBy" rename="category" />
+            <SummarizeField field="log_installs_per_day" action="Avg" rename="avg_log_installs_per_day" />
+            <SummarizeField field="log_ratings_per_day" action="Avg" rename="avg_log_ratings_per_day" />
+            <SummarizeField field="rating" action="Avg" rename="avg_rating_mature_apps" />
+            <SummarizeField field="app_id" action="Count" rename="apps_count" />
+            <SummarizeField field="free_flag " action="Avg" rename="free_share" />
+            <SummarizeField field="ad_supported_flag" action="Avg" rename="ad_supported_share" />
+            <SummarizeField field="iap_flag" action="Avg" rename="iap_share" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="21">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1278" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="IIF([is_free], 1, 0)" field="free_flag " size="8" type="Double" enabled="true" />
+            <FormulaField expression="IIF([ad_supported], 1, 0)" field="ad_supported_flag" size="8" type="Double" enabled="true" />
+            <FormulaField expression="IIF([iap], 1, 0)" field="iap_flag" size="8" type="Double" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>free_flag  = IIF([is_free], 1, 0)
+ad_supported_flag = IIF([ad_supported], 1, 0)
+...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="22">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1686" y="66" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="0.6 * [avg_log_installs_per_day] + 0.4 * [avg_log_ratings_per_day]&#xA;" field="engagement_score " size="8" type="Double" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>engagement_score  = 0.6 * [avg_log_installs_per_day] + 0.4 * [avg_log_ratings_pe...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="23">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+        <Position x="1806" y="66" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SortInfo locale="1033">
+            <Field field="engagement_score " order="Descending" />
+          </SortInfo>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>engagement_score  - Descending</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+    </Node>
+    <Node ToolID="24">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="2010" y="66" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File MaxRecords="" FileFormat="0">C:\Users\LENOVO\Desktop\Databid_Alteryx_Output_S5.csv</File>
+          <Passwords />
+          <Disable>False</Disable>
+          <FormatSpecificOptions>
+            <LineEndStyle>CRLF</LineEndStyle>
+            <Delimeter>,</Delimeter>
+            <ForceQuotes>False</ForceQuotes>
+            <HeaderRow>True</HeaderRow>
+            <CodePage>28591</CodePage>
+            <WriteBOM>True</WriteBOM>
+            <SuppressBlankFile>False</SuppressBlankFile>
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Databid_Alteryx_Output_S5.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+    <Node ToolID="25">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1914" y="66" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="category" selected="True" />
+            <SelectField field="avg_log_installs_per_day" selected="True" />
+            <SelectField field="avg_log_ratings_per_day" selected="True" />
+            <SelectField field="avg_rating_mature_apps" selected="True" type="FixedDecimal" size="19.2" />
+            <SelectField field="apps_count" selected="True" />
+            <SelectField field="free_share" selected="True" />
+            <SelectField field="ad_supported_share" selected="True" />
+            <SelectField field="iap_share" selected="True" />
+            <SelectField field="avg_rating_installed_apps" selected="True" type="FixedDecimal" size="19.2" />
+            <SelectField field="engagement_score " selected="True" />
+            <SelectField field="avg_rating" selected="True" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="30">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="1278" y="294" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>([rating] ) &gt; 0 AND ([installs_clean] &gt; 0)</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>([rating] ) &gt; 0 AND ([installs_clean] &gt; 0)</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="33">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="1374" y="282" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="category" action="GroupBy" rename="category" />
+            <SummarizeField field="rating" action="Avg" rename="avg_rating_installed_apps" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="35">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="1518" y="126" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="category" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="category" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_category" selected="True" rename="Right_category" input="Right_" />
+                <SelectField field="Right_Avg_rating" selected="True" rename="Right_Avg_rating" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="5" Connection="Input2" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="3" Connection="Output" />
+      <Destination ToolID="7" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="5" Connection="Output26" />
+      <Destination ToolID="3" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="7" Connection="Output" />
+      <Destination ToolID="19" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="10" Connection="Output" />
+      <Destination ToolID="11" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="11" Connection="Output" />
+      <Destination ToolID="12" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="12" Connection="Output" />
+      <Destination ToolID="14" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="14" Connection="Output" />
+      <Destination ToolID="15" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="14" Connection="Output" />
+      <Destination ToolID="30" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="15" Connection="True" />
+      <Destination ToolID="16" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="16" Connection="Output" />
+      <Destination ToolID="21" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="19" Connection="Output" />
+      <Destination ToolID="10" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="20" Connection="Output" />
+      <Destination ToolID="35" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="33" Connection="Output" />
+      <Destination ToolID="35" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="21" Connection="Output" />
+      <Destination ToolID="20" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="22" Connection="Output" />
+      <Destination ToolID="23" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="23" Connection="Output" />
+      <Destination ToolID="25" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="25" Connection="Output" />
+      <Destination ToolID="24" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="30" Connection="True" />
+      <Destination ToolID="33" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="35" Connection="Join" />
+      <Destination ToolID="22" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <DefaultTZ value="Local" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="False" />
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>Databid_Alteryx_S5</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="45dbd784-f88f-46fe-abbf-5f2274444908" />
+      <Telemetry>
+        <PreviousWorkflowId value="4f4e306b-27d7-493d-9889-4927633000aa" />
+        <OriginWorkflowId value="4f4e306b-27d7-493d-9889-4927633000aa" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+  </Properties>
+</AlteryxDocument>
