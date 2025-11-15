@@ -1,156 +1,186 @@
-# 📱 Google Play Market Intelligence System  
-**Data Analytics Project using Alteryx + Power BI**
-
-This project analyzes over **1,000,000+ Google Play Store applications** to uncover insights about market performance, category potential, monetization strategies, and user engagement.  
-The analysis supports decisions for **developers, marketers, investors, and product managers.**
+# 📱 Google Play Market Intelligence System
+Data-driven analysis of Google Play Store applications using **Alteryx** for data preparation and **Power BI** for dashboard visualization.  
+This project transforms raw app-store data into actionable insights for developers, marketers, and business strategists.
 
 ---
 
-## 🚀 Project Objectives
-- Identify **top-performing & underperforming app categories**
-- Compare **Paid vs Free** app rating patterns using statistical tests  
-- Detect **outlier apps** using quartile and IQR thresholds  
-- Evaluate **engagement metrics** to identify high-retention categories  
-- Analyze correlations between **ratings & installs**
-- Measure how **update frequency affects user satisfaction**
+## 🧑‍💻 Project Role (My Contribution)
+I contributed to the following key areas:
+
+- **Data Preparation (Alteryx Workflows)**
+- **Data Cleaning & Transformation**
+- **Statistical Analysis & Insight Extraction**
+- **Documentation of workflow, scenarios, and business impact**
+- **Dashboard interpretation and validation**
 
 ---
 
-## 🧑‍💻 My Role
-- **Data Preparation & Cleaning (Alteryx)**
-- **Data Transformation (numeric, text, date)**
-- **Statistical Analysis**
-- **Workflow Documentation**
-- **Collaboration on dashboard design (Power BI)**
+## 📊 Project Overview
+This project analyzes **1 million+ Google Play apps** to understand market performance, growth opportunities, and user behavior.
+
+The analysis answers strategic business questions such as:
+
+- Which app categories have the **highest market potential**?
+- Do **frequent updates** correlate with better ratings?
+- Do **paid apps** have higher average ratings than free apps?
+- Which categories show **high engagement** and strong user retention?
+- Which apps are **outliers** and perform significantly above category norms?
 
 ---
 
-## 🛠 Tools & Technologies
-- **Alteryx Designer** – ETL workflows (S1–S6)
-- **Power BI** – Multi-page interactive dashboards
-- **Excel** – Opportunity score formulas & QA checks
-- **DAX** – Dynamic measures in dashboards
-- **Python** (auxiliary cleaning)
+## 🏗️ Tools & Technologies
+| Task | Tools Used |
+|------|------------|
+| Data Cleaning & Prep | **Alteryx Designer** |
+| Statistical Analysis | Alteryx, Excel |
+| Data Visualization | **Power BI** |
+| Documentation | Word, PDF |
+| Dataset Source | Kaggle (Google Play Store Apps) |
+
+Dataset:  
+https://www.kaggle.com/datasets/gauthamp10/google-playstore-apps
+
+---
+
+## 🔧 Alteryx Workflows (6 Scenarios)
+We built **six workflow pipelines** to analyze different business questions.
+
+### **1️⃣ Identifying Outlier Apps by Category**
+- Detects apps with exceptionally high rating counts.
+- Uses IQR thresholding and quartile scoring.
+- Output: `Top_Outlier.csv`
+
+### **2️⃣ Paid vs Free App Rating Analysis**
+- Compares mean ratings of paid vs free apps.
+- Includes full dataset and equal-sample t-test comparison.
+- Output: `PaidFree_Comparison.csv`
+
+### **3️⃣ Category Growth Potential**
+- Finds categories with **high rating + low competition**.
+- Computes custom “Opportunity Score”.
+- Output: `Category_Opportunity.csv`
+
+### **4️⃣ Rating vs Install Correlation**
+- Determines whether higher ratings result in more installs.
+- Output: `Rating_Install_Relationship.csv`
+
+### **5️⃣ Engagement Score by Category**
+- Combines installs/day and ratings/day.
+- Outputs weighted engagement indexes.
+- Output: `Engagement_Score.csv`
+
+### **6️⃣ Update Frequency Impact**
+- Compares apps updated recently vs rarely.
+- Shows rating differences based on update recency.
+- Output: `UpdateFrequency_Rating.csv`
+
+---
+
+## 📈 Power BI Dashboard (3 Pages)
+
+### **📌 1. Market Overview**
+- Total apps analyzed
+- Category market size
+- Average ratings by category
+- Popular categories (Top 5)
+
+### **📌 2. Product Insight**
+- User engagement vs goal benchmarks
+- Rating vs install relationship scatterplot
+- Breakdown of frequently updated vs infrequently updated apps
+- Top outlier apps table
+
+### **📌 3. Business Opportunities**
+- % Free apps per category
+- Ad-supported vs in-app purchase share
+- Engagement score comparison
+- Growth opportunities for investment
+
+---
+
+## 🔍 Key Insights
+- **Frequent updates → higher ratings**  
+- **Paid apps** have slightly higher average ratings  
+- **Education, Books & Reference, Arcade** = Top satisfaction categories  
+- **Dating, Auto & Vehicles** = Underperforming categories  
+- Over **95% of apps are free**, meaning freemium dominates the ecosystem  
+- Engagement is highest in **Role-Playing, Simulation, Racing** apps  
 
 ---
 
 ## 📂 Project Structure
-Databid/
+📦 Google-Play-Market-Intelligence-System
+│
 
-│── data_source/
+├── 🔹 data_source/
 
-│── Alteryx Workflow/ (S1–S6)
+│      └── googleplaystore.csv (ถ้าแชร์ได้)
 
-│── output/ (CSV results for dashboard)
+├── 🔹 Alteryx_Workflows/
 
-│── Databid_Slide.pptx
+│      ├── S1_OutlierDetection.yxmd
 
-│── Databid_Report.pdf
+│      ├── S2_Paid_vs_Free_Rating.yxmd
 
-│── dashboard/ (Power BI visualization .pbix)
+│      ├── S3_GrowthPotential.yxmd
 
----
+│      ├── S4_Rating_vs_Installs.yxmd
 
-## 🔍 Key Analyses (S1–S6 Workflows)
+│      ├── S5_UserEngagement.yxmd
 
-### **S1 – Outlier Detection (IQR Method)**
-- Detects top apps in each category using:
-  - Q1, Q3 quartiles  
-  - Interquartile Range (IQR)
-  - Upper threshold for Rating Count  
-- Output: *Top_Outlier.csv*
+│      └── S6_UpdateFrequency.yxmd
 
-### **S2 – Paid vs Free Rating Significance Test**
-- Statistical comparison using:
-  - Mean difference  
-  - Pooled Standard Error  
-  - t-value  
-- Output: *Paid_vs_Free_Stats.csv*
 
-### **S3 – Category Opportunity Score**
-- Measures future potential using:
-  - Avg Rating  
-  - Install count  
-  - Category Score = Rating / Installs  
-- Identified high-potential categories (Arcade, Books & Reference)
+├── 🔹 PowerBI_Dashboard/
 
-### **S4 – Correlation: Rating vs Installs**
-- Cleaned and converted text installs (100,000+) → numeric  
-- Found strong **positive correlation**
+│      └── Databid_PowerBI.pbix
 
-### **S5 – Engagement Score**
-- Engagement Score = 0.6 × log(installs/day) + 0.4 × log(ratings/day)  
-- Highlighted categories with the highest retention
+├── 🔹 Output/
 
-### **S6 – Update Frequency Analysis**
-- Regular updates → Higher ratings  
-- Used DaysSinceLastUpdate to classify:
-  - Frequent  
-  - Infrequent  
-- Output supports product maintenance strategy
+│      ├── Top_Outlier.csv
+
+│      ├── Paid_vs_Free_Result.csv
+
+│      ├── Growth_Potential.csv
+
+│      ├── Rating_vs_Installs.csv
+
+│      ├── Engagement_Score.csv
+
+│      └── Update_Frequency.csv
+
+├── 🔹 Documents/
+
+│      ├── Databid_Report.pdf
+
+│      ├── Databid_Slide.pptx
+
+│      └── Databid_AI_Usage_Project.pdf
+
+└── README.md   ← (ไฟล์นี้)
 
 ---
 
-## 📊 Power BI Dashboards
-The project contains **3 interactive dashboards**:
+## 🚀 How to Run This Project
 
-### 1. Market Overview Dashboard
-- Category market size  
-- Average ratings  
-- Total app distribution  
-- Top-performing categories  
+### **1. Load Alteryx Workflows**
+Open each `.yxmd` file in Alteryx Designer  
+Make sure your CSV dataset path matches the workflow Input tool.
 
-### 2. Product Insight Dashboard
-- Engagement vs Target  
-- Outlier apps  
-- Correlation between rating & installs  
-- Update frequency impact  
-
-### 3. Business Opportunities Dashboard
-- Free app share  
-- Monetization model insights  
-- Engagement score overview  
-- Category potential ranking
+### **2. Load Power BI Dashboard**
+Open `Databid_Dashboard.pbix`  
+Ensure CSV output files (S1–S6) are placed in the same relative directory.
 
 ---
 
-## 🧠 Key Insights
-- **Frequent updates** strongly correlate with **higher ratings**
-- Ratings are a **strong driver of install growth**
-- **Free apps dominate the market (95%+)**
-- Categories with **high ratings & low competition** provide strategic opportunities
-- Engagement-heavy categories include:
-  - Simulation  
-  - Racing  
-  - Role Playing  
+## 📎 Useful Links
+- Dataset: https://www.kaggle.com/datasets/gauthamp10/google-playstore-apps  
+- Tools: Alteryx Designer, Microsoft Power BI
 
 ---
 
-## 📌 Conclusion
-This project demonstrates the full data analytics lifecycle:
-- Data collection  
-- ETL workflow  
-- Statistical testing  
-- Visualization  
-- Insight communication  
-
-It serves as a decision-making tool for key stakeholders in the mobile app ecosystem.
-
----
-
-## 🔗 Project Files
-| File | Description |
-|------|-------------|
-| `Databid_Report.pdf` | Full report and methodology |
-| `Databid_Slide.pptx` | Presentation slides |
-| `*.csv` | Workflow outputs |
-| `*.pbix` | Power BI dashboard |
-
----
-
-## 📬 Contact
-**Phakphop Phunphoem**  
-Email: gonglolpk@gmail.com  
-GitHub: https://github.com/Phakphop506  
-
-
+## 👨‍💻 Author
+**Phakphop Phunphoem (Gong)**  
+Data Analyst (SQL, Python, Power BI, Alteryx)  
+📍 Mahidol University, ICT Faculty  
+📧 gonglolpk@gmail.com  
