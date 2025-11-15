@@ -112,10 +112,6 @@ We built **six workflow pipelines** to analyze different business questions.
 📦 Google-Play-Market-Intelligence-System
 │
 
-├── 🔹 data_source/
-
-│      └── googleplaystore.csv (ถ้าแชร์ได้)
-
 ├── 🔹 Alteryx_Workflows/
 
 │      ├── S1_OutlierDetection.yxmd
@@ -131,7 +127,7 @@ We built **six workflow pipelines** to analyze different business questions.
 │      └── S6_UpdateFrequency.yxmd
 
 
-├── 🔹 PowerBI_Dashboard/
+├── 🔹 PowerBI
 
 │      └── Databid_PowerBI.pbix
 
@@ -153,9 +149,7 @@ We built **six workflow pipelines** to analyze different business questions.
 
 │      ├── Databid_Report.pdf
 
-│      ├── Databid_Slide.pptx
-
-│      └── Databid_AI_Usage_Project.pdf
+│      ├── Databid_Slide.pdf
 
 └── README.md   ← (ไฟล์นี้)
 
